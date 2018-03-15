@@ -28,7 +28,7 @@ chr3	0.8333325
 """
 Created on Thu Mar 15 19:28:57 2018
 
-@author: l00424630
+@author: liudiwei
 """
 import os
 
