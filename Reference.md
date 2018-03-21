@@ -1,8 +1,9 @@
 ## paper
 
-https://www.sciencedirect.com/science/article/pii/S000634959679210X
-https://www.hindawi.com/journals/mpe/2012/132625/
-
+- https://www.sciencedirect.com/science/article/pii/S000634959679210X
+- https://www.hindawi.com/journals/mpe/2012/132625/
+- [A Generalized Topological Entropy for Analyzing the Complexity of DNA Sequences](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088519)
+- [DNA entropy reveals a significant difference in complexity between housekeeping and tissue specific gene promoters](https://www.sciencedirect.com/science/article/pii/S1476927115300037)
 
 ## Server
 
