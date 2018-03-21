@@ -6,7 +6,7 @@
 - [DNA entropy reveals a significant difference in complexity between housekeeping and tissue specific gene promoters](https://www.sciencedirect.com/science/article/pii/S1476927115300037)
 - [A novel numerical mapping method based on entropy for digitizing DNA sequences](https://rd.springer.com/article/10.1007/s00521-017-2871-5)
 - [Advanced protein coding region prediction applying robust SVD algorithm](http://ieeexplore.ieee.org/abstract/document/8307887/)
-
+- [A novel DNA mapping scheme for improved exon prediction using digital filters](http://ieeexplore.ieee.org/abstract/document/8307889/)
 ## Server
 
 - http://bioinformatics.hitsz.edu.cn/Pse-in-One/DNA/Kmer/
