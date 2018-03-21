@@ -7,3 +7,5 @@ https://www.hindawi.com/journals/mpe/2012/132625/
 ## Server
 
 - http://bioinformatics.hitsz.edu.cn/Pse-in-One/DNA/Kmer/
+- http://biit.cs.ut.ee/gprofiler/
+- http://bioinformatics.hitsz.edu.cn/repRNA/RNA/PseSSC/
