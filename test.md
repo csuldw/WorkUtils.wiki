@@ -2,7 +2,7 @@
 """
 Created on Wed Apr 04 17:12:30 2018
 
-@author: l00424630
+@author: liudiwei
 """
 import numpy as np
 from bp import Network
