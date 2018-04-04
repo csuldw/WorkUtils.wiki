@@ -2,7 +2,7 @@
 """
 Created on Wed Apr 04 09:33:57 2018
 
-@author: l00424630
+@author: liudiwei
 """
 
 import numpy as np
