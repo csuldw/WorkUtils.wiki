@@ -25,3 +25,6 @@ Viruses by AR Model through Artificial
 Neural Networks ](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.359.8956&rep=rep1&type=pdf)
 - [Identification of Protein Coding Regions in the Eukaryotic DNA Sequences Based on Marple Algorithm and Wavelet Packets Transform
 ](https://www.hindawi.com/journals/aaa/2014/402567/)
+- [A New Predictor of Coding Regions in Genomic
+Sequences using a Combination of Different
+Approaches](https://www.researchgate.net/profile/Juan_Lorenzo-Ginori/publication/235216482_A_New_Predictor_of_Coding_Regions_in_Genomic_Sequences_using_a_Combination_of_Different_Approaches/links/56bcc97f08ae9ca20a4cd800/A-New-Predictor-of-Coding-Regions-in-Genomic-Sequences-using-a-Combination-of-Different-Approaches.pdf)
