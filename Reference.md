@@ -19,3 +19,9 @@
 ## add ref
 
 - https://ac.els-cdn.com/S0030402616307501/1-s2.0-S0030402616307501-main.pdf?_tid=c3c87c45-f805-45e4-b960-6ae344e88cf8&acdnat=1522670338_40658413aabea8a6084c209a6d1adba8
+
+- [Analysis and Classification of Hiv-1 SubType
+Viruses by AR Model through Artificial
+Neural Networks ](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.359.8956&rep=rep1&type=pdf)
+- [Identification of Protein Coding Regions in the Eukaryotic DNA Sequences Based on Marple Algorithm and Wavelet Packets Transform
+](https://www.hindawi.com/journals/aaa/2014/402567/)
