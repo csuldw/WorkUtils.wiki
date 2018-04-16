@@ -2,7 +2,7 @@
 """
 Created on Mon Apr 16 09:50:26 2018
 
-@author: l00424630
+@author: liudiwei
 """
 import re
 import math
