@@ -28,3 +28,7 @@ Neural Networks ](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.359.8
 - [A New Predictor of Coding Regions in Genomic
 Sequences using a Combination of Different
 Approaches](https://www.researchgate.net/profile/Juan_Lorenzo-Ginori/publication/235216482_A_New_Predictor_of_Coding_Regions_in_Genomic_Sequences_using_a_Combination_of_Different_Approaches/links/56bcc97f08ae9ca20a4cd800/A-New-Predictor-of-Coding-Regions-in-Genomic-Sequences-using-a-Combination-of-Different-Approaches.pdf)
+
+
+
+http://www.mdpi.com/1420-3049/21/8/983/htm
